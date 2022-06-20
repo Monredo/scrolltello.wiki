@@ -1,2 +1,2 @@
 # Downloading themes
-* Scrollbar Theme download instructions
+* [Themes](https://github.com/Monredo/scrollbar-themes/wiki/Themes)
