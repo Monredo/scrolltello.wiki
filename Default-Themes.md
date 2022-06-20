@@ -1,0 +1,1 @@
+in The default-themes folder, The [lighttheme.css](https://github.com/Monredo/scrollbar-themes/blob/main/themes/default-themes/lighttheme.css) and [darktheme.css](https://github.com/Monredo/scrollbar-themes/blob/main/themes/default-themes/darktheme.css) are the Default themes.
