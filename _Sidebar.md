@@ -1,3 +1,2 @@
 # What's New
-- [Pink theme](https://github.com/Monredo/scrollbar-themes/blob/main/themes/pinktheme.css), a scrollbar theme for people to use.
-- `::-webkit-scrollbar-corner` - The bottom corner of the scrollbar, where both horizontal and vertical scrollbars meet. The themes often the bottom-right corner of the browser window.
+- [Win95 theme](https://github.com/Monredo/scrolltello/blob/main/themes/win95theme.css), a Windows 95 styled scrollbar theme for people to use for older websites.
