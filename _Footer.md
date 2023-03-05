@@ -1,1 +1,1 @@
-[Home](https://github.com/Monredo/scrollbar-themes) - [Wiki](https://github.com/Monredo/scrollbar-themes/wiki) - [Version 0.0.8](https://github.com/Monredo/scrolltello/discussions/5)
+[Home](https://github.com/Monredo/scrollbar-themes) - [Wiki](https://github.com/Monredo/scrollbar-themes/wiki) - [Version 0.0.8](https://github.com/Monredo/scrolltello/discussions/6)
